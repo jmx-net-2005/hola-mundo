@@ -1,0 +1,25 @@
+:root {
+  --theme-bg: #0a0e27;
+  --theme-surface: #1a1f3a;
+  --theme-primary: #00d9ff;
+  --theme-accent: #ff006e;
+  --theme-text: #e2e8f0;
+  --theme-text-muted: #8b92b0;
+  --theme-border: #00d9ff;
+  --theme-font: 'Press Start 2P', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--theme-bg);
+  color: var(--theme-text);
+  font-family: var(--theme-font);
+  min-height: 100vh;
+}
+
+/* Tu CSS va aquí. Usa las variables --theme-* para mantener tu paleta. */
